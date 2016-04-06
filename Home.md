@@ -1,6 +1,4 @@
-Welcome to the pagekicker-community wiki! 
-
-The current PageKicker code base includes 23,800 lines of code, mostly in bash and python, almost all of it written by me.  It does something really cool: it takes book specifications, searches permissioned content, fetches, architects, analyzes, assembles, designs, converts, distributes, and delivers a book on any nonfiction topic in a matter of minutes, at a cost of pennies, at scale. If you have ever thought, "this is an interesting idea, I wish I could be more involved somehow" -- now is the time!  There is going to be plenty to do in addition to just coding.  We need information architects, marketers, data scientists, editors -- everything involved in publishing.
+Welcome to the pagekicker-community wiki!  The current PageKicker code base includes 23,800 lines of code, mostly in bash and python, almost all of it written by me.  It does something really cool: it takes book specifications, searches permissioned content, fetches, architects, analyzes, assembles, designs, converts, distributes, and delivers a book on any nonfiction topic in a matter of minutes, at a cost of pennies, at scale. If you have ever thought, "this is an interesting idea, I wish I could be more involved somehow" -- now is the time!  There is going to be plenty to do in addition to just coding.  We need information architects, marketers, data scientists, editors, designers ---- everything involved in publishing.
 
 **Getting started:**
 
