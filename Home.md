@@ -11,7 +11,7 @@ To make things tractable, I am going to release chunks of code on a daily basis 
 
 --FredZ
 
-** Changelist **
+Changelist
 
 * Added open source [text summarizer](https://github.com/fredzannarbor/pagekicker-community/wiki/Summarizers) written by @scientistJeff.  It is in scripts/includes/PK*. 
 
