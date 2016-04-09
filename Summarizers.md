@@ -1,4 +1,4 @@
-Open source and proprietary summarizers can be plugged into the PageKicker pipeline.  The initial distribution includes a summarizer written in Python -- scripts/includes/PKsum.py.
+Open source and proprietary summarizers are optionally plugged into the PageKicker document analysis and assembly pipeline.  The initial distribution includes a summarizer written in Python by Jeffrey Herbstmann @ScientistJeff -- scripts/includes/PKsum.py.
 
 **Benefits to readers**
 
