@@ -6,12 +6,11 @@ There are two major components of the current PageKicker architecture:
 ##The Pipeline
 
 There are two main scripts -- create-catalog-entry.sh and builder.sh -- plus many helper scripts.  To make these two major scripts more readable, many components are sourced into the scripts at run time.  These files are usually (but not always) stored in scripts/includes.  Some "includes" are also stored in bin/ (this is inconsistent and should be remedied) and some standalone scripts are stored in includes/ (ditto).
-[config.txt](wiki/config.txt)
+
 ### create-catalog-entry.sh
 
-The script begins by getting configuration information from ../conf/config.txt.  
-
+The script begins by getting configuration information from ../conf/
+[config.txt](https://github.com/fredzannarbor/pagekicker-community/wiki/config.txt)
 
 
 ##The Store
-
