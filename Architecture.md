@@ -13,7 +13,11 @@ The most important thing to understand about this script is that **it creates th
 
 The script begins by getting configuration information from ../conf/[config.txt](https://github.com/fredzannarbor/pagekicker-community/wiki/config.txt)
 
-It initializes logging and timestamp then assigns a unique SKU to the product that is being built. 
+It initializes logging and timestamp then assigns a unique SKU to the product that is being built by reading the "next" SKU from a flat file.  At present there is no automatic way to prevent different installations from creating identical SKUs.
+
+Next it reads a bunch of default variable values from includes/set-variables, then begins looping over the command-line parameters.  This parameter processing logic is drawn from a reliable source (Greg's Bash FAQ?) and has proven to be very robust.
+
+Every catalog creation job has its own uuid, either assigned at the command line or produced here.
 
 
 ##The Store
