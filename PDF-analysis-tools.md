@@ -31,3 +31,8 @@ Requires: imagemagick, pdftk, pdftotext, ebook-convert, Cmdflesh.jar
 
 ### Syntax: 
 
+--decimator.sh --pdfinfile --pdfurl --reporttitle --tldr --outdir --passuuid
+
+Either pdfinfile or pdfurl is required. 
+
+tldr is a user-provided nutshell summary of the PDF that appears on a slide by itself.
