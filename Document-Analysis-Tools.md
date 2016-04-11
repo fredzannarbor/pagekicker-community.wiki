@@ -1,0 +1,1 @@
+The Document Analysis Tools script **dat.sh** accepts a single document in any format (PDF, docx, markdown), runs a battery of analyses on the document, creates a "follow-up" report based on its analysis of the original document, and delivers results.
