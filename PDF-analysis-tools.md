@@ -25,5 +25,9 @@ Decimator is a script that runs against any PDF (lengthy ones are assumed) and c
 
 Decimator accepts either local PDF files or an URL to a PDF file as input.
 
+Location: scripts/bin/decimator.sh
+
+Requires: imagemagick, pdftk, pdftotext, ebook-convert, Cmdflesh.jar
+
 ### Syntax: 
 
