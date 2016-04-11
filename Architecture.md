@@ -9,8 +9,11 @@ There are two main scripts -- create-catalog-entry.sh and builder.sh -- plus man
 
 ### create-catalog-entry.sh
 
-The script begins by getting configuration information from ../conf/
-[config.txt](https://github.com/fredzannarbor/pagekicker-community/wiki/config.txt)
+The most important thing to understand about this script is that **it creates the metadata for the book,** _not the book itself._ In fact, in the PageKicker system, the primary act of original invention is creating the metadata.  Once the book specifications have been created, the book building script (builder.sh) simply does its best to build a book that matches those specifications as well as possible.
+
+The script begins by getting configuration information from ../conf/[config.txt](https://github.com/fredzannarbor/pagekicker-community/wiki/config.txt)
+
+It initializes logging and timestamp then assigns a unique SKU to the product that is being built. 
 
 
 ##The Store
