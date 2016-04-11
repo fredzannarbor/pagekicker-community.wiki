@@ -21,7 +21,7 @@ outputs:
 
 ## decimator.sh
 
-Decimator is a script that runs against any PDF (lengthy ones are assumed) and creates a 10-slide presentation-style deck with a mix of images and text.  The goal is to reduce any PDF, however lengthy and technical, to a simple deck that can be paged through in 5 minutes or less.
+Decimator is a script that runs against any PDF (lengthy ones are assumed) and creates a 10-slide presentation-style deck with a mix of images and text.  The goal is to reduce any PDF, however lengthy and technical, to a simple deck that can be paged through in 5 minutes or less.  This is very rough, primarily because I have not solved the issues involved in generating pretty output slides. I tried using LaTex but its defaults are heavily tilted towards portrait with wide margins, which is pretty much the opposite of what's needed here.  We could do the text in imagemagick but that requires a lot of time-consuming tweaking that I have not yet been able to prioritize.
 
 Decimator accepts either local PDF files or an URL to a PDF file as input.
 
