@@ -14,10 +14,6 @@ This is already a substantial and complex repository: there are 23800 lines of c
 
 --FredZ
 
-Changelist
-
-* Added open source [text summarizer](https://github.com/fredzannarbor/pagekicker-community/wiki/Summarizers) written by @scientistJeff.  It is in scripts/includes/PK*. 
-* Added bin, includes, lib, conf, local-data directories.
 
 
 
