@@ -1,4 +1,4 @@
-**xform.sh** is a handler program that transforms (xforms) xml input from webforms into shell commands such as "create catalog entry", "add robot", or "build book". 
+**xform.sh** is a handler program found in bin/ that transforms (xforms) xml input from webforms into shell commands such as "create catalog entry", "add robot", or "build book". 
 
 Syntax:
 
