@@ -1,5 +1,6 @@
 **bin/videofetcher.py**
 
+**videofetcher** is a proof of concept program that fetches video content and creates a book-like "container" of summary clips
 
 `usage: videofetcher.py [-h] [--videosource api-name] [--infile path]`
                        `[--outdir path] [--auth-vimeo path] [--lang lang-code]`
