@@ -7,7 +7,7 @@ To make this revolution in algorithmic publishing become mainstream, the books n
 **Getting started:**
 
 *  go to the PageKicker [demo workbench](https://www.PageKicker.com/index.php/workbench), fill out the form with 5 or 10 seeds (key phrases), and you will get a test book back via email in a minute or so.
-*  download the [Android app](https://play.google.com/store/apps/details?id=com.pagekicker.www&hl=en) (iOS coming soon) as a sample client
+*  download the [iOS](https://itunes.apple.com/us/app/pagekicker/id1079882706?ls=1&mt=8) or [Android](https://play.google.com/store/apps/details?id=com.pagekicker.www&hl=en) apps  as a sample client
 *  review the Roadmap and [Architecture](https://github.com/fredzannarbor/pagekicker-community/wiki/Architecture) documents.
 
 This is already a substantial and complex repository: there are 23800 lines of code and more than 50 scripts.  To make things tractable, I am going to release chunks of code on a daily basis until the working product is available.  You can start contributing code and insight right away.  Please let me know directly what you want to do and I will find a place for you! 
