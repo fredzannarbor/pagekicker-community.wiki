@@ -2,7 +2,7 @@ Welcome to the pagekicker-community wiki!  PageKicker does something really cool
 
 The problem we are solving is one that most people take for granted: writing and publishing a book takes months of effort and costs tens of thousands of dollars in fully loaded labor costs.  If you think this is interesting -- now is the time to get involved! 
 
-**Getting started:**
+More pages coming soon. For now, browse the right hand pane.
 
 
 --FredZ
